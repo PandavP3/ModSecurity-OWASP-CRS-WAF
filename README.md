@@ -282,7 +282,7 @@ Through this project I learned:
 
 Cybersecurity | SOC | Blue Team | Web Application Security
 
-GitHub: https://github.com/<your-username>
+GitHub: https://github.com/PandavP3
 
 ---
 
